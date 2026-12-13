@@ -1,0 +1,1 @@
+This do-file imports American Community Survey (ACS) microdata from IPUMS USA, merges each respondent's birth state with state compulsory schooling law (CSL) data based on the year they turned 14, constructs the analysis variables, restricts the sample to employed individuals, produces summary statistics (Table 1), and saves the cleaned dataset used in the regression do-file.
