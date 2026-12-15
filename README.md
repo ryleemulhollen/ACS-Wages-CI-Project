@@ -2,7 +2,7 @@ This project estimates the return to schooling for U.S.-born workers (incwage) u
 
 The first do file, 1.import ACS data 2025-10-15.do will import, clean, and merge ACS data after you have downloaded it from IPUMS. You will need to double check your file and folder labels to ensure you import successfully. It will also produce summary statistics tables in a csv file format.
 
-To run the Regression and Table Code, You will need to download the following packages. Make sure you use data file you merged and cleaned in the previous do file:
+To run 4.ACSReg_and_Tables_UPDATED20261212.do, You will need to download the following packages. Make sure you use data file you merged and cleaned in the previous do file:
 
 ```stata
 ssc install estout
